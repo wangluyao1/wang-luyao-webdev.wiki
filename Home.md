@@ -9,4 +9,4 @@ Link to Project:
 https://wang-luyao-webdev.herokuapp.com/project/index.html
 
 Link to assignments: 
-https://wang-luyao-webdev.herokuapp.com/assignment/
+Assignment 2: https://wang-luyao-webdev.herokuapp.com/assignment/assignment2/
