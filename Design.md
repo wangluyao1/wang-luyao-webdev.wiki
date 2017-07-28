@@ -4,7 +4,11 @@ Where We Eat
 <h2>Team Member</h2>
 Luyao Wang
 <h2>Diagram</h2>
+<br>
 
+![](https://github.com/wangluyao1/wang-luyao-webdev/blob/master/attachment/diagram.png)
+<br>
+<h2>Description</h2>
 <h3>Object and Object</h3>
 <b>Restaurant</b><br>
 1. Can be put in general user's restaurant lists.
