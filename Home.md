@@ -11,4 +11,6 @@ https://wang-luyao-webdev.herokuapp.com/project/index.html
 <h3> Link to assignments: </h3> 
 Assignment 2: https://wang-luyao-webdev.herokuapp.com/assignment/assignment2/
 
-Assignment 3: https://wang-luyao-webdev.herokuapp.com/assignment/assignment3/
+Assignment 3 and Assignment 4: https://wang-luyao-webdev.herokuapp.com/assignment/assignment3/
+
+Assignment 5: https://wang-luyao-webdev.herokuapp.com/assignment/assignment5/
