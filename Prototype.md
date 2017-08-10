@@ -45,20 +45,20 @@ b. alice's received messages have this message<br>
 <br>
 <b>General User</b>
 1. Have restaurant lists.<br>
-2. Have public posts(review) and private posts.
-3. Can comment or like other general users' public posts. 
-4. Can follow and like restaurant lists.
+2. Have public posts(review) and private posts.<br>
+3. Can comment or like other general users' public posts. <br>
+4. Can follow and like restaurant lists.<br>
 <br>
 <h3>Test for User to Domain Relation</h3>
 <b>Restaurant Manager</b>
 alice/alice<br>
-1. CRUD his restaurants
-2. comment generl users' posts
+1. CRUD his restaurants<br>
+2. comment generl users' posts<br>
 a. alice's comments have this comment<br>
 b. this post's comments have this comment<br>
-3. like generl users' posts
-a. alice's likes have this like
-b. this post' likes have this like
+3. like generl users' posts<br>
+a. alice's likes have this like<br>
+b. this post' likes have this like<br>
 <b>General User</b>
 bob/bob<br>
 1. CRUD restaurant lists<br>
