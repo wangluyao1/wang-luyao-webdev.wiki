@@ -39,7 +39,7 @@ a. bob's sended messages have this message<br>
 b. alice's received messages have this message<br>
 
 <h3>User to Domain Relation</h3>
-<b>Restaurant Manager</b>
+<b>Restaurant Manager</b><br>
 1. Can create and Edit menu of his restaurants.<br>
 2. Can comment or like general users' public posts.<br> 
 <br>
