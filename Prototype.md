@@ -18,11 +18,11 @@ a. bob's followers have alice<br>
 b. alice's followings have bob<br>
 <br>
 2.Unfollow bob<br>
-Expected result: <br>
 a. alice is removed in bob's followers<br>
 b. bob is removed in alice's followings<br>
 <br>
 3.Message bob<br>
+<br>
 <b>General User</b><br>
 bob/bob<br>
 <br>
@@ -39,3 +39,36 @@ a. bob's sended messages have this message<br>
 b. alice's received messages have this message<br>
 
 <h3>User to Domain Relation</h3>
+<b>Restaurant Manager</b>
+1. Can create and Edit menu of his restaurants.<br>
+2. Can comment or like general users' public posts.<br> 
+<br>
+<b>General User</b>
+1. Have restaurant lists.<br>
+2. Have public posts(review) and private posts.
+3. Can comment or like other general users' public posts. 
+4. Can follow and like restaurant lists.
+<br>
+<h3>Test for User to Domain Relation</h3>
+<b>Restaurant Manager</b>
+alice/alice<br>
+1. CRUD his restaurants
+2. comment generl users' posts
+a. alice's comments have this comment<br>
+b. this post's comments have this comment<br>
+3. like generl users' posts
+a. alice's likes have this like
+b. this post' likes have this like
+<b>General User</b>
+bob/bob<br>
+1. CRUD restaurant lists<br>
+2. CRUD posts about restaurant<br>
+3. Comment other gereral users' posts<br>
+a. bob's comments have this comment<br>
+b. this post's have this comment<br>
+4. Like other gereral users' posts<br>
+a. bob's likes have this comment<br>
+b. this post's likes have this like<br>
+5. Like other gereral users' restaurant list<br>
+a. bob's likes of this restaurant list have this comment<br>
+b. this restaurant list's likes have this like<br>
