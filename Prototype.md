@@ -56,19 +56,23 @@ alice/alice<br>
 2. comment generl users' posts<br>
 a. alice's comments have this comment<br>
 b. this post's comments have this comment<br>
+<br>
 3. like generl users' posts<br>
 a. alice's likes have this like<br>
 b. this post' likes have this like<br>
-<b>General User</b>
+<br>
+<b>General User</b><br>
 bob/bob<br>
 1. CRUD restaurant lists<br>
 2. CRUD posts about restaurant<br>
 3. Comment other gereral users' posts<br>
 a. bob's comments have this comment<br>
 b. this post's have this comment<br>
+<br>
 4. Like other gereral users' posts<br>
 a. bob's likes have this comment<br>
 b. this post's likes have this like<br>
+<br>
 5. Like other gereral users' restaurant list<br>
 a. bob's likes of this restaurant list have this comment<br>
 b. this restaurant list's likes have this like<br>
