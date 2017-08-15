@@ -1,4 +1,5 @@
 <h2>Prototype</h2>
+https://what-we-eat.herokuapp.com/#!/ 
 <h3> User to User Relation</h3>
 <b>Restaurant manager</b><br>
 1. Followed or unfollowed by general users<br>
